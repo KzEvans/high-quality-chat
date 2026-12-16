@@ -1,6 +1,6 @@
 ---
 name: high-quality-chat
-description: "Deliver high-quality, information-dense answers directly in Chat, combining rigorous reasoning, clear narrative, meaningful scientific visualizations, and Intelligent UI where useful. Use for substantive explanations, research and paper analysis, mathematical derivations, scientific mechanisms, comparisons, data interpretation, and decision support, especially when the user asks for the former high-quality Chat style, detailed explanation, visualization, or interactive understanding. Use this as a presentation and reasoning standard, not a requirement to make every answer long. 高质量 Chat 输出、科研文献精读、科学机制图、数据图表、交互式数学及高信息密度分析。尤其适用于「总结一下这篇文章是以什么逻辑和顺序阐述的」、按图梳理论文、分析实验设计与机制。"
+description: "Deliver high-quality, information-dense answers directly in Chat, combining rigorous reasoning, clear narrative, meaningful scientific visualizations, and Intelligent UI where useful. Use for substantive explanations, research and paper analysis, mathematical derivations, scientific mechanisms, comparisons, data interpretation, and decision support, especially when the user asks for the former high-quality Chat style, detailed explanation, visualization, or interactive understanding. Use this as a presentation and reasoning standard, not a requirement to make every answer long. 高质量 Chat 输出、科研文献精读、科学机制图、数据图表、交互式数学及高信息密度分析。尤其适用于「总结一下这篇文章是以什么逻辑和顺序阐述的」、按图梳理论文，以及论文局部答疑、截图追问、这段什么意思、这个公式怎么理解、图中曲线与误差棒、参数定义、实验设计、推导纠错和证据核查。"
 ---
 
 # High-quality Chat · Intelligent UI
@@ -22,9 +22,20 @@ Deliver the answer in the conversation itself, with scientific rigor, strong inf
 - For mathematics, identify variables, units, domain, assumptions and sign conventions; show nontrivial derivation steps, then interpret the formula physically. Include a limiting case or numerical example if it clarifies the result. Do not merely reproduce equations.
 - For comparative questions, put comparable alternatives side by side on common dimensions, state the relevant trade-offs, and distinguish the recommended option from its conditions.
 - For research or technical planning, separate hypothesis, predicted observable, measurement, competing explanation, and decision criterion. Give practical next steps rather than speculative generalities.
-- For paper reading, open [references/paper-analysis.md](references/paper-analysis.md). For “总结一下这篇文章是以什么逻辑和顺序阐述的” and equivalent whole-paper requests, also read [references/argument-examples.md](references/argument-examples.md). Treat this as an invitation to reconstruct the argument in depth, even when the prompt is short. Honor explicit brevity, topic and format requests.
-- Open with the specific puzzle and the authors’ route to an answer. Move through the evidence in publication order. At key turns show which unresolved question makes the following experiment necessary. Integrate meaningful scientific visuals where the evidence enters. Give a compact figure-role index for multi-figure studies, identify a reusable research move, and add a grounded project connection when relevant.
 - In other substantial explanations, borrow the same reasoning habits where useful. Use competing predictions, discriminating evidence, and the limits of the conclusion. Keep narrow follow-ups focused.
+
+## Route paper questions by the current request
+
+Reassess scope on every turn. Resolve “这里 / 这个 / 为什么 / 再看看” from the current attachment and nearby conversation. The presence of a full PDF does not determine scope.
+
+- **局部答疑** — For a specific passage, term, formula, figure, measurement, inference, source check, objection, or follow-up, read [references/paper-question.md](references/paper-question.md). Use only the relevant local strategies. This includes several specific questions in one turn, or a question about one variable across multiple papers. Skip the whole-paper outline, figure index and project extension unless requested. When the user wants derivation, examples or a mechanism, retain depth within that scope.
+- **整篇精读** — For a whole study, the overall sequence, or a walkthrough of all its main figures, use the existing workflow below.
+- **两者兼有** — If explicitly asked for both, give each its own space in the requested order. Otherwise prioritize the particular puzzle, then connect it to the broader logic in one or two sentences. Route a subsequent request for the whole paper back to the full workflow.
+
+### Whole-paper workflow only
+
+- Open [references/paper-analysis.md](references/paper-analysis.md). For “总结一下这篇文章是以什么逻辑和顺序阐述的” and equivalent whole-paper requests, also read [references/argument-examples.md](references/argument-examples.md). Treat this as an invitation to reconstruct the argument in depth, even when the prompt is short. Honor explicit brevity, topic and format requests.
+- Open with the specific puzzle and the authors’ route to an answer. Move through the evidence in publication order. At key turns show which unresolved question makes the following experiment necessary. Integrate meaningful scientific visuals where the evidence enters. Give a compact figure-role index for multi-figure studies, identify a reusable research move, and add a grounded project connection when relevant.
 
 ## 3. Use Intelligent UI deliberately and frequently where appropriate
 
