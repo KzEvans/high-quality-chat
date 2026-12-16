@@ -1,0 +1,13 @@
+interface:
+  display_name: 高质量 Chat · Intelligent UI
+  short_description: 在聊天中提供高信息密度、严谨分析和有实际价值的科学可视化与交互
+  default_prompt: 使用 $high-quality-chat，以高质量聊天形式深入分析这个问题，并在有帮助时生成科学图示、数据图表和交互组件。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
