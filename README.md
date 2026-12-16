@@ -20,6 +20,20 @@ git clone https://github.com/KzEvans/high-quality-chat.git
 
 如果客户端只能读取文件，可以把整个仓库放进工作区，并明确要求模型阅读 [SKILL.md](SKILL.md) 及其引用的指南后再回答。
 
+## 整篇精读与局部答疑
+
+按本轮问题的范围选择模块，无需手动切换。即使已经上传整篇 PDF，也可以只问其中一个细节。
+
+| 提问 | 回答方式 |
+| --- | --- |
+| “总结一下这篇文章是以什么逻辑和顺序阐述的” | 按原文顺序梳理证据，解释主图之间的联系 |
+| “这个公式的积分下限为什么是 0？” | 从符号和参考时刻入手，解释积分区间及物理意义 |
+| “图中实线和误差棒分别代表什么？” | 对照原图、图注和方法，指出能确定的信息与缺口 |
+| “作者真的测到了这个速率吗？” | 区分直接信号、模型拟合和机制推断，说明还需要什么证据 |
+| “先讲全文，再详细推导式（4）” | 按指定顺序组合两种回答，避免重复背景 |
+
+例如，读完全文后追问“这个指数小于 1，为什么还能说明链伸展了？”，回答会先区分标度指数与拉伸比，再用原文的参照模型和简短算例说明差异。继续追问时保留已核对的样品与符号。
+
 ## 读一篇论文时会得到什么
 
 | 阅读层次 | 回答要解决的问题 |
@@ -57,6 +71,7 @@ git clone https://github.com/KzEvans/high-quality-chat.git
 | --- | --- |
 | [SKILL.md](SKILL.md) | 核心指令、适用场景、回答深度及质量检查 |
 | [references/paper-analysis.md](references/paper-analysis.md) | 论文阅读顺序、图表解读和证据判断 |
+| [references/paper-question.md](references/paper-question.md) | 独立的局部答疑模块，含截图定位、推导、读图、实验对照和纠错示例 |
 | [references/argument-examples.md](references/argument-examples.md) | 四种研究论证方式的中文示例 |
 | [agents/openai.yaml](agents/openai.yaml) | 显示名称、默认提示和调用配置 |
 | [assets/icon.svg](assets/icon.svg) | Skill 图标 |
